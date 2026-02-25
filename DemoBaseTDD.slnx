@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../../../../../../Desktop/asp.net/TDD-DemoBase/DemoBaseTDD/DemoBaseTDD.Tests/DemoBaseTDD.Tests.csproj" />
+  <Project Path="../../../../../../Desktop/asp.net/TDD-DemoBase/DemoBaseTDD/DemoBaseTDD/DemoBaseTDD.csproj" />
+  <Project Path="../../../../../../Desktop/asp.net/TDD-DemoBase/DemoBaseTDD/Exercice1.Tests/Exercice1.Tests.csproj" />
+  <Project Path="../../../../../../Desktop/asp.net/TDD-DemoBase/DemoBaseTDD/Exercice1/Exercice1.csproj" />
+</Solution>
